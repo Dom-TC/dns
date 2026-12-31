@@ -29,7 +29,7 @@
       auto-ttl: true
   ttl: 300
   type: A
-  value: 100.115.168.126
+  value: 100.74.143.81
 
 "*._domainkey":
   octodns:
